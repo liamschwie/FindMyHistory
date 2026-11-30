@@ -1,0 +1,13 @@
+Package: com.liamschwie.findmyhistory
+Name: FindMyHistory
+Version: 0.2.6
+Architecture: iphoneos-arm
+Description: Records AirTag location, battery and firmware history inside Find My. All data stays on-device.
+Maintainer: liamschwie
+Author: liamschwie
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Conflicts: com.liam.findmyhistory
+Replaces: com.liam.findmyhistory
+Icon: https://raw.githubusercontent.com/liamschwie/FindMyHistory/main/icon.png
+Homepage: https://github.com/liamschwie/FindMyHistory
